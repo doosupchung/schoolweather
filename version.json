@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/doosupchung/schoolweather/releases/download/v1.2/SchoolWeather.apk",
-  "notes": "체감온도 표시, 캐시 안전 검증, 예보 실패 알림 추가",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/doosupchung/schoolweather/releases/download/v1.0/SchoolWeather.apk",
+  "notes": "첫 배포",
   "minSupportedVersionCode": 1
 }
